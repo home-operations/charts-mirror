@@ -1,0 +1,6 @@
+---
+artifactName: airflow
+source:
+  helm:
+    registry: https://airflow.apache.org
+    version: 1.22.0
