@@ -3,4 +3,4 @@ artifactName: tailscale-operator
 source:
   helm:
     registry: https://pkgs.tailscale.com/helmcharts
-    version: 1.104.7
+    version: 1.106.3
