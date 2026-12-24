@@ -1,0 +1,6 @@
+---
+artifactName: kruise
+source:
+  helm:
+    registry: https://openkruise.github.io/charts
+    version: 1.9.3
