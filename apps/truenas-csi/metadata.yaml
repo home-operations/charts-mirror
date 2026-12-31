@@ -3,4 +3,4 @@ artifactName: truenas-csi
 source:
   helm:
     registry: https://raw.githubusercontent.com/truenas/truenas-csi/master/charts
-    version: 1.4.0
+    version: 1.5.0
